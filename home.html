@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | Andy's Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Lilita+One&family=Permanent+Marker&family=Caveat:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="home.html">
+        Andy's Room<small>a toy story blog </small></a
+      >
+      <button
+        class="nav-toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="ic ic-woody" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="home.html" aria-current="page">Home</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="wrap">
+      <aside class="aside-left" aria-label="The Claw">
+        <div class="widget">
+          <h2>The Claw</h2>
+          <div class="in">
+            <div class="cm" id="claw-machine">
+              <div class="cm-top">Pick a post!</div>
+              <div class="cm-glass" id="cm-glass">
+                <span class="cm-rail" aria-hidden="true"></span>
+                <div class="cm-claw" id="cm-claw" aria-hidden="true">
+                  <span class="cm-cable"></span>
+                  <div class="cm-hand">
+                    <span class="cm-arm l"></span><span class="cm-arm r"></span
+                    ><span class="cm-head"></span
+                    ><span class="cm-grip" id="cm-grip"></span>
+                  </div>
+                </div>
+                <span class="cm-chute" aria-hidden="true"></span>
+              </div>
+              <div class="cm-panel">
+                <span class="cm-stick" id="cm-stick" aria-hidden="true"
+                  ><i></i
+                ></span>
+                <button class="cm-btn" id="cm-btn" type="button">
+                  Drop the claw
+                </button>
+              </div>
+            </div>
+            <p class="cm-ticket" id="cm-ticket" aria-live="polite" hidden></p>
+          </div>
+        </div>
+      </aside>
+      <main>
+        <section class="hero">
+          <h1>Welcome to<br />Andy's Room!</h1>
+          <p>
+            Our toys come alive when you're not looking. Here's the blog where
+            they tell all their stories.
+          </p>
+          <div class="toys" aria-hidden="true">
+            <span><span class="ic ic-woody" aria-hidden="true"></span></span
+            ><span><span class="ic ic-buzz" aria-hidden="true"></span></span
+            ><span><span class="ic ic-jessie" aria-hidden="true"></span></span
+            ><span><span class="ic ic-potato" aria-hidden="true"></span></span>
+          </div>
+          <p><a class="btn alt" href="blogs.html">Read the blogs</a></p>
+        </section>
+        <section>
+          <span class="tape"></span>
+          <h2>Latest from the toy box</h2>
+          <div class="grid">
+            <article class="post">
+              <div class="thumb c1">
+                <span class="ic ic-woody" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">characters</span>
+                <h3>Why Woody Never Gave Up</h3>
+                <time>Nov 1</time>
+                <p>
+                  Woody has always been the kind of toy who puts everyone else
+                  before himself.
+                </p>
+                <a class="btn" href="blogs.html#post1">Read</a>
+              </div>
+            </article>
+            <article class="post">
+              <div class="thumb c2">
+                <span class="ic ic-buzz" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">characters</span>
+                <h3>Buzz's Identity Crisis</h3>
+                <time>Oct 28</time>
+                <p>
+                  When we first meet him, Buzz genuinely believes he is on a
+                  mission to save the galaxy.
+                </p>
+                <a class="btn" href="blogs.html#post2">Read</a>
+              </div>
+            </article>
+            <article class="post">
+              <div class="thumb c3">
+                <span class="ic ic-planet" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">places</span>
+                <h3>Pizza Planet Road Trip</h3>
+                <time>Oct 24</time>
+                <p>
+                  Is it really a Toy Story adventure if Pizza Planet doesn't
+                  make an appearance?
+                </p>
+                <a class="btn" href="blogs.html#post3">Read</a>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section>
+          <h2>Toy rules of the day</h2>
+          <p>
+            A toy's job is never really just to sit on a shelf. It's to be there
+            for the adventures, survive the occasional accident, and make sure
+            no friend gets left behind. We have a few important rules around
+            here: be loyal, stay together, embrace the unexpected, and remember
+            that every toy deserves to feel loved. And whatever happens, there's
+            always room for one more friend in the toy box.
+          </p>
+        </section>
+      </main>
+      <aside class="aside-right">
+        <div class="widget">
+          <h2>Toy ID</h2>
+          <div class="in">
+            <div class="idcard">
+              <span class="hole"></span>
+              <div class="idtop"><span>Property of Andy</span></div>
+              <div class="idrow">
+                <span class="ic ic-kei" aria-hidden="true"></span>
+                <div><strong>Kei </strong><small>Deputy blogger</small></div>
+              </div>
+              <dl>
+                <dt>Toy type</dt>
+                <dd>Blogger</dd>
+                <dt>Owner</dt>
+                <dd>Andy</dd>
+                <dt>Status</dt>
+                <dd>YOLO!!</dd>
+              </dl>
+              <div class="idsign">Andy</div>
+            </div>
+          </div>
+        </div>
+        <div class="widget">
+          <h2>Pull my string!</h2>
+          <div class="in">
+            <div class="pullbox" id="pullbox">
+              <p class="bubble" id="quote" aria-live="polite">
+                Pull the ring and I'll talk!
+              </p>
+              <div class="voicebox" id="voicebox" aria-hidden="true"></div>
+              <div class="rig">
+                <span class="string" aria-hidden="true"></span>
+                <button
+                  class="ring"
+                  id="pull"
+                  type="button"
+                  aria-label="Pull Woody's string"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="widget">
+          <h2>Currently</h2>
+          <div class="in">
+            <div class="etch" id="etch">
+              <div class="etch-screen">
+                <ul class="etch-set on">
+                  <li><b>watching</b> Toy Story</li>
+                  <li><b>eating</b> a Pizza Planet slice</li>
+                  <li><b>listening</b> You've Got a Friend in Me</li>
+                  <li><b>feeling</b> to infinity!</li>
+                </ul>
+                <ul class="etch-set">
+                  <li><b>reading</b> the toy rule book</li>
+                  <li><b>missing</b> Bo Peep</li>
+                  <li><b>wishing</b> for a sleepover at Andy's</li>
+                  <li><b>wearing</b> my sheriff star</li>
+                </ul>
+                <svg
+                  class="etch-doodle"
+                  viewBox="0 0 120 50"
+                  aria-hidden="true"
+                >
+                  <path d="M0 46H38V28L54 14L70 28V46H82V36H92V46H120" />
+                </svg>
+              </div>
+              <button
+                class="eknob l"
+                type="button"
+                aria-label="Shake and draw the next list"
+              ></button>
+              <span class="etch-hint">turn a knob</span>
+              <button
+                class="eknob r"
+                type="button"
+                aria-label="Shake and draw the next list"
+              ></button>
+            </div>
+          </div>
+        </div>
+        <div class="widget">
+          <h2>Toy Chest</h2>
+          <div class="in">
+            <div class="chest" id="chest">
+              <div class="chest-tags">
+                <a class="toytag" href="blogs.html?find=Woody">Woody</a
+                ><a class="toytag" href="blogs.html?find=Buzz">Buzz</a
+                ><a class="toytag" href="blogs.html?find=Jessie">Jessie</a
+                ><a class="toytag" href="blogs.html?find=Bo+Peep">Bo Peep</a
+                ><a class="toytag" href="blogs.html?find=Potato"
+                  >Mr. Potato Head</a
+                ><a class="toytag" href="blogs.html?find=Pizza+Planet"
+                  >Pizza Planet</a
+                ><a class="toytag" href="blogs.html?find=Sunnyside">Sunnyside</a
+                ><a class="toytag" href="blogs.html?find=Claw">The Claw</a>
+              </div>
+              <div class="chest-lid" aria-hidden="true"></div>
+              <button
+                class="chest-body"
+                type="button"
+                aria-expanded="false"
+                aria-label="Open the toy chest"
+              >
+                <span class="chest-plate">Andy's Toys</span
+                ><span class="latch"></span>
+              </button>
+            </div>
+            <p class="chest-hint" id="chest-hint">
+              Click the chest to see what's inside
+            </p>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <footer class="site-footer">
+      <span class="andy">ANDY</span>
+      <p>Made with love for every toy in the toy box.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

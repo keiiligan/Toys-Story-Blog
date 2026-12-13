@@ -1,0 +1,1 @@
+Put woody.png, buzz.png, jessie.png and potato.png in this folder.

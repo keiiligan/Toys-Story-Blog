@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blogs | Andy's Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Lilita+One&family=Permanent+Marker&family=Caveat:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="home.html"
+        >Andy's Room<small>a toy story blog</small></a
+      >
+      <button
+        class="nav-toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="ic ic-woody" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="blogs.html" aria-current="page">Blogs</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="wrap">
+      <aside class="aside-left" aria-label="The Claw">
+        <div class="widget">
+          <h2>The Claw</h2>
+          <div class="in">
+            <div class="cm" id="claw-machine">
+              <div class="cm-top">Pick a post!</div>
+              <div class="cm-glass" id="cm-glass">
+                <span class="cm-rail" aria-hidden="true"></span>
+                <div class="cm-claw" id="cm-claw" aria-hidden="true">
+                  <span class="cm-cable"></span>
+                  <div class="cm-hand">
+                    <span class="cm-arm l"></span><span class="cm-arm r"></span
+                    ><span class="cm-head"></span
+                    ><span class="cm-grip" id="cm-grip"></span>
+                  </div>
+                </div>
+                <span class="cm-chute" aria-hidden="true"></span>
+              </div>
+              <div class="cm-panel">
+                <span class="cm-stick" id="cm-stick" aria-hidden="true"
+                  ><i></i
+                ></span>
+                <button class="cm-btn" id="cm-btn" type="button">
+                  Drop the claw
+                </button>
+              </div>
+            </div>
+            <p class="cm-ticket" id="cm-ticket" aria-live="polite" hidden></p>
+          </div>
+        </div>
+      </aside>
+      <main>
+        <section>
+          <span class="tape"></span>
+          <h2>All blog posts</h2>
+          <div class="filters" role="group" aria-label="Filter posts">
+            <button class="on" data-tag="all">All</button
+            ><button data-tag="characters">Characters</button
+            ><button data-tag="places">Places</button
+            ><button data-tag="lists">Lists</button
+            ><button data-tag="trivia">Trivia</button>
+          </div>
+          <div class="grid">
+            <article class="post" id="post1" data-tag="characters">
+              <div class="thumb c1">
+                <span class="ic ic-woody" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">characters</span>
+                <h3>Why Woody Never Gave Up</h3>
+                <time>Nov 1</time>
+                <p>
+                  Woody has always been the kind of toy who puts everyone else
+                  before himself.
+                </p>
+                <button class="btn" type="button">Read</button>
+                <div class="full" hidden>
+                  <p>
+                    Woody has always been the kind of toy who puts everyone else
+                    before himself. From the moment Buzz Lightyear arrived,
+                    Woody struggled with the thought of being replaced. He was
+                    jealous, afraid, and sometimes even selfish, but beneath all
+                    of that was a toy who desperately wanted to feel needed.
+                  </p>
+                  <p>
+                    What makes Woody special, however, is that he never stopped
+                    caring. Even when things became difficult, he continued
+                    looking for his friends, protecting them, and making sure
+                    nobody was left behind. Throughout the franchise, we see him
+                    grow from a toy afraid of losing his place into someone who
+                    understands that being loved isn't the same as being
+                    someone's favorite. <br />
+                    <br />
+
+                    Perhaps that's why Woody's story is so bittersweet. He spent
+                    so much of his life making sure everyone had somewhere to
+                    belong, until he eventually had to learn that he deserved to
+                    find his own place, too.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="post" id="post2" data-tag="characters">
+              <div class="thumb c2">
+                <span class="ic ic-buzz" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">characters</span>
+                <h3>Buzz Lightyear's Identity Crisis</h3>
+                <time>Oct 28</time>
+                <p>
+                  When we first meet him, Buzz genuinely believes he is on a
+                  mission to save the galaxy.
+                </p>
+                <button class="btn" type="button">Read</button>
+                <div class="full" hidden>
+                  <p>
+                    Buzz Lightyear's journey has always been more than just
+                    learning that he isn't a real space ranger. When we first
+                    meet him, Buzz genuinely believes he is on a mission to save
+                    the galaxy. He doesn't see himself as a toy, and perhaps
+                    that's what makes his introduction so memorable. He arrives
+                    with confidence, a sense of purpose, and absolutely no idea
+                    that he is living in a child's bedroom.
+                  </p>
+                  <p>
+                    But what I find most interesting about Buzz is what happens
+                    after he discovers the truth. Suddenly, the identity he has
+                    built his entire existence around comes crashing down. He
+                    isn't the hero he thought he was, and for a while, he
+                    doesn't know who he is without that title.
+                    <br />
+                    <br />
+
+                    Yet Buzz eventually learns that being a toy doesn't make him
+                    any less special. He finds a different kind of purpose
+                    through friendship, loyalty, and the people he learns to
+                    care about. And honestly, there's something quite beautiful
+                    about watching someone discover that they don't have to be
+                    who they originally imagined themselves to be to matter.
+                    <br />
+                    <br />
+                    To infinity and beyond, indeed.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="post" id="post3" data-tag="places">
+              <div class="thumb c3">
+                <span class="ic ic-planet" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">places</span>
+                <h3>Pizza Planet Road Trip</h3>
+                <time>Oct 24</time>
+                <p>
+                  Is it really a Toy Story adventure if Pizza Planet doesn't
+                  make an appearance?
+                </p>
+                <button class="btn" type="button">Read</button>
+                <div class="full" hidden>
+                  <p>
+                    Is it really a Toy Story adventure if Pizza Planet doesn't
+                    make an appearance? What started as a simple trip to a pizza
+                    restaurant became one of the franchise's most recognizable
+                    locations. With its arcade games, alien toys, oversized
+                    pizza slices, and that iconic claw machine, Pizza Planet
+                    feels like every child's dream of an afternoon out. It's the
+                    kind of place that makes you wish you could shrink yourself
+                    down and explore every corner of it.
+                  </p>
+                  <p>
+                    But Pizza Planet is more than just a restaurant. It's where
+                    some of the toys' most unexpected adventures begin, from
+                    Woody and Buzz's little detour in the first film to the
+                    unforgettable appearance of the little green aliens. There's
+                    something comforting about seeing it return throughout the
+                    franchise. If I ever find myself in a Pizza Planet, I
+                    already know exactly where I'm heading: straight to the claw
+                    machine. The aliens would understand.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="post" id="post4" data-tag="lists">
+              <div class="thumb c4">
+                <span class="ic ic-star" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">lists</span>
+                <h3>Ranking the Best Toy Moments</h3>
+                <time>Oct 20</time>
+                <p>
+                  Ranking the best moments in Toy Story is probably one of the
+                  hardest things a fan could ask me to do.
+                </p>
+                <button class="btn" type="button">Read</button>
+                <div class="full" hidden>
+                  <p>
+                    How am I supposed to choose between Buzz discovering he's a
+                    toy, Woody and Buzz finally becoming friends, or those
+                    heartbreaking moments when the toys have to say goodbye?
+                    Every film brings something different to the table, and
+                    somehow, even the smallest scenes manage to leave a lasting
+                    impression.
+                  </p>
+                  <p>
+                    What I love most is that the best moments aren't necessarily
+                    the loudest or most adventurous ones. Sometimes, it's a
+                    simple conversation, a reassuring gesture, or a character
+                    finally realizing how much their friends mean to them. Toy
+                    Story has a way of making ordinary moments feel
+                    extraordinary. I could probably spend an entire afternoon
+                    ranking scenes, changing my mind, and defending my choices.
+                    And even then, I'd probably forget a dozen other moments
+                    worth mentioning.
+                    <br />
+                    <br />
+                    But my favorite is definitely JESSIE!!!
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="post" id="post5" data-tag="trivia">
+              <div class="thumb c5">
+                <span class="ic ic-claw" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">trivia</span>
+                <h3>The Claw Is Our Master</h3>
+                <time>Oct 16</time>
+                <p>
+                  The little green aliens might just be some of the funniest
+                  characters in the entire franchise.
+                </p>
+                <button class="btn" type="button">Read</button>
+                <div class="full" hidden>
+                  <p>
+                    The little green aliens might just be some of the funniest
+                    characters in the entire franchise. With their identical
+                    voices, three eyes, and absolute devotion to the claw,
+                    they've managed to become unforgettable despite having
+                    relatively little screen time. Their introduction at Pizza
+                    Planet is already hilarious, especially when they treat the
+                    claw machine as some kind of divine being capable of
+                    choosing their destiny.
+                  </p>
+                  <p>
+                    What makes them even more entertaining is how genuinely
+                    devoted they remain to their beliefs. Their dramatic
+                    reactions, synchronized movements, and constant chanting
+                    never fail to make me laugh. And let's not forget that they
+                    eventually become part of the gang themselves! There's
+                    something rather sweet about how these little aliens find a
+                    family among toys who are just as unusual as they are. The
+                    claw may have chosen them, but I think they found something
+                    much better: friends.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="post" id="post6" data-tag="places">
+              <div class="thumb c3">
+                <span class="ic ic-bear" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">places</span>
+                <h3>Sunnyside Daycare, Reviewed</h3>
+                <time>Oct 12</time>
+                <p>
+                  Endless playtime, plenty of children, colorful rooms, and no
+                  forgotten toys collecting dust on a shelf.
+                </p>
+                <button class="btn" type="button">Read</button>
+                <div class="full" hidden>
+                  <p>
+                    At first glance, Sunnyside Daycare looks like paradise.
+                    Endless playtime, plenty of children, colorful rooms, and no
+                    forgotten toys collecting dust on a shelf. After everything
+                    Woody and his friends have been through, finding a place
+                    where toys can supposedly be played with every day sounds
+                    like a dream come true. Honestly, who wouldn't want that?
+                    Well, apparently, our favorite toys had a very different
+                    experience.
+                  </p>
+                  <p>
+                    Behind those cheerful walls, however, is one of the most
+                    unsettling settings in the entire franchise. Lotso's little
+                    kingdom is practically a dictatorship disguised as a
+                    daycare, complete with unfair rules, manipulation, and a
+                    rather unfortunate prison-like situation. What makes it even
+                    scarier is how welcoming everything looks at first.
+                    Sunnyside is a reminder that not every place that promises
+                    happiness actually delivers it. My official review? Lovely
+                    playground, questionable management, and absolutely terrible
+                    customer service. Would not recommend.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="post" id="post7" data-tag="characters">
+              <div class="thumb c1">
+                <span class="ic ic-jessie" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">characters</span>
+                <h3>Jessie and Bullseye</h3>
+                <time>Oct 8</time>
+                <p>
+                  After experiencing abandonment with Emily, she knows exactly
+                  how painful it feels to be left behind.
+                </p>
+                <button class="btn" type="button">Read</button>
+                <div class="full" hidden>
+                  <p>
+                    There's something especially sweet about Jessie and
+                    Bullseye's friendship. Jessie is loud, energetic,
+                    expressive, and full of personality, while Bullseye is a
+                    gentle horse who communicates almost entirely through his
+                    adorable expressions. They make such a lovely pair, and I
+                    think their relationship is one of those little details that
+                    makes the Toy Story universe feel so alive. You don't need
+                    lengthy conversations to understand how much these two care
+                    about each other.
+                  </p>
+                  <p>
+                    Jessie's backstory also makes their bond even more
+                    meaningful. After experiencing abandonment with Emily, she
+                    knows exactly how painful it feels to be left behind.
+                    Bullseye, on the other hand, becomes a companion she can
+                    trust and someone who makes her feel less alone. Their
+                    friendship is a gentle reminder that love doesn't always
+                    need words. Sometimes, it looks like a horse happily running
+                    toward you, waiting for you to climb onto his back, or
+                    simply choosing to stay by your side. I will always have a
+                    soft spot for these two.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="post" id="post8" data-tag="characters">
+              <div class="thumb c2">
+                <span class="ic ic-potato" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">characters</span>
+                <h3>Mr. Potato Head, Grumpy Genius</h3>
+                <time>Oct 4</time>
+                <p>
+                  If there's one toy who always has something to complain about,
+                  it's Mr. Potato Head.
+                </p>
+                <button class="btn" type="button">Read</button>
+                <div class="full" hidden>
+                  <p>
+                    If there's one toy who always has something to complain
+                    about, it's Mr. Potato Head. Sarcastic, impatient, and
+                    occasionally dramatic, he somehow manages to turn even the
+                    simplest situations into an opportunity for an argument. His
+                    detachable body parts make for some of the funniest visual
+                    jokes in the franchise, and his relationship with Mrs.
+                    Potato Head adds another layer of humor to his already
+                    entertaining personality.
+                  </p>
+                  <p>
+                    But beneath all that grumpiness is a toy who genuinely cares
+                    about his friends, even if he'd rather lose an eyebrow than
+                    admit it. He sticks with the group through their adventures
+                    and never hesitates to help when things get difficult. I
+                    especially love how his humor balances out the more
+                    emotional moments of the films. Every group of friends needs
+                    someone who complains about everything but would still show
+                    up when it matters. Mr. Potato Head is exactly that person.
+                    Or, well, potato.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="post" id="post9" data-tag="characters">
+              <div class="thumb c4">
+                <span class="ic ic-bow" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">characters</span>
+                <h3>Bo Peep Comes Back</h3>
+                <time>Sep 30</time>
+                <p>She sees the world compared to Woody.</p>
+                <button class="btn" type="button">Read</button>
+                <div class="full" hidden>
+                  <p>
+                    Bo Peep's return is one of the most interesting developments
+                    in the entire franchise. When we first meet her, she's a
+                    gentle porcelain shepherdess who often serves as Woody's
+                    love interest. However, after being absent from the third
+                    film, her return in Toy Story 4 introduces us to an entirely
+                    different side of her. She's independent, resourceful,
+                    adventurous, and no longer someone who simply waits around
+                    for another toy to decide what happens next.
+                  </p>
+                  <p>
+                    What makes her character so interesting is how differently
+                    she sees the world compared to Woody. While he struggles
+                    with the idea of leaving behind everything he has ever
+                    known, Bo has already learned that there's a whole world
+                    beyond a child's bedroom. Her journey challenges Woody's
+                    understanding of what it means to be a toy and what it means
+                    to have a purpose. I love that her story isn't simply about
+                    finding her way back to Woody. It's about finding herself,
+                    too. And honestly, she deserves every bit of that freedom.
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="post" id="post10" data-tag="places">
+              <div class="thumb c5">
+                <span class="ic ic-cloud" aria-hidden="true"></span>
+              </div>
+              <div class="body">
+                <span class="tag">places</span>
+                <h3>A Tour of Andy's Room</h3>
+                <time>Sep 26</time>
+                <p>
+                  Welcome to Andy's room, where toys come alive the moment
+                  nobody is watching.
+                </p>
+                <button class="btn" type="button">Read</button>
+                <div class="full" hidden>
+                  <p>
+                    From Woody's familiar spot on the bed to the little green
+                    army men keeping watch, every corner holds a piece of
+                    childhood nostalgia. It's an ordinary bedroom, really, but
+                    through the eyes of the toys, it becomes an entire world
+                    filled with adventures, friendships, and the occasional
+                    disaster. There's something magical about imagining what
+                    happens in a child's room when the door closes and nobody is
+                    looking.
+                  </p>
+                  <p>
+                    But as the franchise progresses, Andy's room becomes more
+                    than just a setting. It represents childhood itself: the
+                    games we played, the things we treasured, and the little
+                    worlds we created without realizing how quickly time would
+                    pass. Watching the room change as Andy grows older is
+                    surprisingly emotional. The toys remain the same, but the
+                    child they belong to doesn't. And perhaps that's what makes
+                    Andy's room so special. It's a place we eventually have to
+                    leave behind, but one we never completely forget. After all,
+                    a little part of childhood will always live there.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+      <aside class="aside-right">
+        <div class="widget">
+          <h2>Toy ID</h2>
+          <div class="in">
+            <div class="idcard">
+              <span class="hole"></span>
+              <div class="idtop"><span>Property of Andy</span></div>
+              <div class="idrow">
+                <span class="ic ic-kei" aria-hidden="true"></span>
+                <div><strong>Kei </strong><small>Deputy blogger</small></div>
+              </div>
+              <dl>
+                <dt>Toy type</dt>
+                <dd>Blogger</dd>
+                <dt>Owner</dt>
+                <dd>Andy</dd>
+                <dt>Status</dt>
+                <dd>YOLO!!</dd>
+              </dl>
+              <div class="idsign">Andy</div>
+            </div>
+          </div>
+        </div>
+        <div class="widget">
+          <h2>Pull my string!</h2>
+          <div class="in">
+            <div class="pullbox" id="pullbox">
+              <p class="bubble" id="quote" aria-live="polite">
+                Pull the ring and I'll talk!
+              </p>
+              <div class="voicebox" id="voicebox" aria-hidden="true"></div>
+              <div class="rig">
+                <span class="string" aria-hidden="true"></span>
+                <button
+                  class="ring"
+                  id="pull"
+                  type="button"
+                  aria-label="Pull Woody's string"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="widget">
+          <h2>Currently</h2>
+          <div class="in">
+            <div class="etch" id="etch">
+              <div class="etch-screen">
+                <ul class="etch-set on">
+                  <li><b>watching</b> Toy Story</li>
+                  <li><b>eating</b> a Pizza Planet slice</li>
+                  <li><b>listening</b> You've Got a Friend in Me</li>
+                  <li><b>feeling</b> to infinity!</li>
+                </ul>
+                <ul class="etch-set">
+                  <li><b>reading</b> the toy rule book</li>
+                  <li><b>missing</b> Bo Peep</li>
+                  <li><b>wishing</b> for a sleepover at Andy's</li>
+                  <li><b>wearing</b> my sheriff star</li>
+                </ul>
+                <svg
+                  class="etch-doodle"
+                  viewBox="0 0 120 50"
+                  aria-hidden="true"
+                >
+                  <path d="M0 46H38V28L54 14L70 28V46H82V36H92V46H120" />
+                </svg>
+              </div>
+              <button
+                class="eknob l"
+                type="button"
+                aria-label="Shake and draw the next list"
+              ></button>
+              <span class="etch-hint">turn a knob</span>
+              <button
+                class="eknob r"
+                type="button"
+                aria-label="Shake and draw the next list"
+              ></button>
+            </div>
+          </div>
+        </div>
+        <div class="widget">
+          <h2>Toy Chest</h2>
+          <div class="in">
+            <div class="chest" id="chest">
+              <div class="chest-tags">
+                <a class="toytag" href="blogs.html?find=Woody">Woody</a
+                ><a class="toytag" href="blogs.html?find=Buzz">Buzz</a
+                ><a class="toytag" href="blogs.html?find=Jessie">Jessie</a
+                ><a class="toytag" href="blogs.html?find=Bo+Peep">Bo Peep</a
+                ><a class="toytag" href="blogs.html?find=Potato"
+                  >Mr. Potato Head</a
+                ><a class="toytag" href="blogs.html?find=Pizza+Planet"
+                  >Pizza Planet</a
+                ><a class="toytag" href="blogs.html?find=Sunnyside">Sunnyside</a
+                ><a class="toytag" href="blogs.html?find=Claw">The Claw</a>
+              </div>
+              <div class="chest-lid" aria-hidden="true"></div>
+              <button
+                class="chest-body"
+                type="button"
+                aria-expanded="false"
+                aria-label="Open the toy chest"
+              >
+                <span class="chest-plate">Andy's Toys</span
+                ><span class="latch"></span>
+              </button>
+            </div>
+            <p class="chest-hint" id="chest-hint">
+              Click the chest to see what's inside
+            </p>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <footer class="site-footer">
+      <span class="andy">ANDY</span>
+      <p>Made with love for every toy in the toy box.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

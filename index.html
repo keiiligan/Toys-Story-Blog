@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Andy's Room</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&family=Lilita+One&family=Permanent+Marker&family=Rye&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="landing">
+    <main class="stage">
+      <section class="tv" id="tv" aria-label="Retro television">
+        <div class="antenna" aria-hidden="true"><i></i><i></i></div>
+        <div class="cab">
+          <div class="front">
+            <div class="bezel">
+              <div class="screen" id="screen">
+                <div class="ch ch1" data-ch="1">
+                  <video
+                    src="videos/channel1.mp4"
+                    loop
+                    playsinline
+                    preload="auto"
+                  ></video>
+                  <div>
+                    <div class="em"><span class="ic ic-woody"></span></div>
+                    <div class="big">Toy Story 2</div>
+                    <div class="sub">Woody's Roundup</div>
+                  </div>
+                </div>
+                <div class="ch ch2" data-ch="2">
+                  <video
+                    src="videos/channel2.mp4"
+                    loop
+                    playsinline
+                    preload="auto"
+                  ></video>
+                  <div>
+                    <div class="em"><span class="ic ic-bear"></span></div>
+                    <div class="big">Toy Story 3</div>
+                    <div class="sub">Sunnyside Daycare</div>
+                  </div>
+                </div>
+                <div class="ch ch3" data-ch="3">
+                  <video
+                    src="videos/channel3.mp4"
+                    loop
+                    playsinline
+                    preload="auto"
+                  ></video>
+                  <div>
+                    <div class="em">
+                      <span class="ic ic-buzz"></span
+                      ><span class="ic ic-woody"></span>
+                    </div>
+                    <div class="big">Toy Story</div>
+                    <div class="sub">To infinity and beyond!</div>
+                  </div>
+                </div>
+                <canvas id="noise" width="160" height="120"></canvas>
+                <div class="ch0" id="ch0"><p>NO SIGNAL</p></div>
+                <div class="scan"></div>
+                <div class="osd" id="osd">CH 01</div>
+              </div>
+            </div>
+            <div class="panel">
+              <span class="plate">Andy</span>
+              <div class="dial">
+                <span style="left: 20.4%; top: 14.8%">1</span
+                ><span style="left: 50%; top: 4%">2</span
+                ><span style="left: 79.6%; top: 14.8%">3</span
+                ><button
+                  class="knob invite"
+                  id="knob"
+                  aria-label="Change channel"
+                ></button>
+              </div>
+              <div class="dial small" aria-hidden="true">
+                <div class="knob"></div>
+              </div>
+              <span class="led" id="led"></span>
+              <div class="grille" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+          <div class="strip" aria-hidden="true">
+            <div class="knobs">
+              <i class="k"></i><i class="k"></i><i class="k"></i>
+            </div>
+            <div class="vent"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="feet" aria-hidden="true"><i></i><i></i></div>
+        <div class="shelf" aria-hidden="true"></div>
+      </section>
+    </main>
+    <div class="flash" id="flash"></div>
+    <script>
+      const tv = document.getElementById("tv"),
+        screen = document.getElementById("screen"),
+        knob = document.getElementById("knob"),
+        noise = document.getElementById("noise"),
+        ch0 = document.getElementById("ch0"),
+        osd = document.getElementById("osd"),
+        flash = document.getElementById("flash"),
+        led = document.getElementById("led");
+      const ctx = noise.getContext("2d");
+      const glow = ["#ffffff26", "#ff9a3c66", "#c78bff66", "#6ec0ff77"]; // room light from the screen
+      const ZOOM_DELAY = 1300; // ms the last channel plays before the TV zooms in
+      let state = 0,
+        busy = false,
+        osdTimer;
+      knob.style.transform = "rotate(-80deg)";
+
+      (function draw() {
+        const img = ctx.createImageData(noise.width, noise.height);
+        for (let i = 0; i < img.data.length; i += 4) {
+          const v = Math.random() * 255;
+          img.data[i] = img.data[i + 1] = img.data[i + 2] = v;
+          img.data[i + 3] = 255;
+        }
+        ctx.putImageData(img, 0, 0);
+        setTimeout(() => requestAnimationFrame(draw), 60);
+      })();
+
+      // channel videos: when a file loads, it replaces the title card
+      const vids = [...document.querySelectorAll(".ch video")];
+      vids.forEach((v) =>
+        v.addEventListener("loadeddata", () =>
+          v.closest(".ch").classList.add("has-video"),
+        ),
+      );
+      function playChannel(n) {
+        vids.forEach((v) => {
+          if (+v.closest(".ch").dataset.ch === n) {
+            v.currentTime = 0;
+            v.muted = false;
+            v.play().catch(() => {
+              v.muted = true;
+              v.play().catch(() => {});
+            });
+          } else v.pause();
+        });
+      }
+      function show(n) {
+        document
+          .querySelectorAll(".ch[data-ch]")
+          .forEach((c) => c.classList.toggle("on", +c.dataset.ch === n));
+        document.body.style.setProperty("--glow", glow[n]);
+        playChannel(n);
+      }
+
+      knob.addEventListener("click", () => {
+        if (busy) return;
+        busy = true;
+        state++;
+        knob.classList.remove("invite");
+        led.classList.add("on");
+        knob.style.transform = `rotate(${-80 + state * 40}deg)`;
+        ch0.classList.add("gone");
+        noise.classList.remove("off");
+        show(0); // static burst
+        setTimeout(() => {
+          show(state);
+          noise.classList.add("off");
+          osd.textContent = "CH 0" + state;
+          osd.classList.add("show");
+          clearTimeout(osdTimer);
+          osdTimer = setTimeout(() => osd.classList.remove("show"), 1800);
+          if (state < 3) {
+            busy = false;
+            return;
+          }
+          setTimeout(zoomIn, ZOOM_DELAY);
+        }, 550);
+      });
+
+      function zoomIn() {
+        const t = tv.getBoundingClientRect(),
+          s = screen.getBoundingClientRect();
+        const cx = s.left + s.width / 2,
+          cy = s.top + s.height / 2;
+        const scale =
+          Math.max(innerWidth / s.width, innerHeight / s.height) * 1.1;
+        tv.style.transformOrigin = `${cx - t.left}px ${cy - t.top}px`;
+        tv.classList.add("zoom");
+        tv.style.transform = `translate(${innerWidth / 2 - cx}px,${innerHeight / 2 - cy}px) scale(${scale})`;
+        setTimeout(() => flash.classList.add("go"), 2100);
+        setTimeout(() => {
+          location.href = "home.html";
+        }, 2800);
+      }
+    </script>
+  </body>
+</html>
